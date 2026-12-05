@@ -14,12 +14,12 @@
 }
 
 .blueprint-grid {
-  background-image: radial-gradient(rgba(30, 64, 175, 0.14) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(111, 69, 33, 0.15) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 
 .dark .blueprint-grid {
-  background-image: radial-gradient(rgba(96, 165, 250, 0.12) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(224, 159, 90, 0.12) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 

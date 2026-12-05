@@ -88,10 +88,10 @@ export const PersonalSection: React.FC = () => {
                 <path
                   d="M 42 54 L 56 26 L 30 74 L 46 24"
                   fill="none"
-                  stroke="#2563EB"
+                  stroke="#6F4521"
                   strokeWidth="1.2"
                   strokeDasharray="2.5 2"
-                  opacity="0.7"
+                  opacity="0.75"
                 />
               </svg>
 
